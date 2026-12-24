@@ -1,8 +1,4 @@
 
--- =====================================
---             JN SCRIPT
---          Julian Henrique
--- =====================================
 
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
